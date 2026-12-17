@@ -9,7 +9,7 @@ require (
 	k8s.io/apimachinery v0.38.0
 	k8s.io/apiserver v0.38.0
 	k8s.io/client-go v0.38.0
-	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603
+	k8s.io/kube-openapi v0.0.0-20261124193638-7c5f465a2be7
 )
 
 require (
